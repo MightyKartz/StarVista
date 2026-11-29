@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "Python",
   "languageColor": "#3572a5",
-  "stars": 188218,
-  "forks": 45825,
-  "openIssues": 773,
-  "pushedAt": "2026-11-28T08:50:17Z",
+  "stars": 188214,
+  "forks": 45819,
+  "openIssues": 799,
+  "pushedAt": "2026-11-29T10:13:28Z",
   "topics": [
     "agentic-ai",
     "agents",
@@ -26,7 +26,7 @@
   ],
   "license": null,
   "activity": "active",
-  "starDelta7d": 96,
+  "starDelta7d": 86,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/130738209?v=4",
   "languages": {
     "Python": 0.68,
@@ -52,14 +52,14 @@
   },
   "releases": [
     {
-      "tag": "autogpt-platform-beta-v0.12.1",
-      "name": "🚀 AutoGPT Platform v0.12.1",
-      "publishedAt": "2026-11-26T09:11:17Z"
-    },
-    {
       "tag": "preview-seed-fixture",
       "name": "Preview seed fixture (rolling)",
       "publishedAt": "2026-08-06T04:50:42Z"
+    },
+    {
+      "tag": "autogpt-platform-beta-v0.12.1",
+      "name": "🚀 AutoGPT Platform v0.12.1",
+      "publishedAt": "2026-11-26T09:11:17Z"
     },
     {
       "tag": "autogpt-platform-beta-v0.12.0",
@@ -119,12 +119,8 @@
       "stars": 186780
     },
     {
-      "date": "2026-08-29",
-      "stars": 186969
-    },
-    {
-      "date": "2026-08-31",
-      "stars": 187023
+      "date": "2026-08-30",
+      "stars": 186998
     },
     {
       "date": "2026-09-01",
@@ -151,8 +147,8 @@
       "stars": 187164
     },
     {
-      "date": "2026-09-08",
-      "stars": 187194
+      "date": "2026-09-07",
+      "stars": 187176
     },
     {
       "date": "2026-09-09",
@@ -175,8 +171,8 @@
       "stars": 187292
     },
     {
-      "date": "2026-09-15",
-      "stars": 187358
+      "date": "2026-09-14",
+      "stars": 187316
     },
     {
       "date": "2026-09-16",
@@ -203,8 +199,8 @@
       "stars": 187469
     },
     {
-      "date": "2026-09-23",
-      "stars": 187503
+      "date": "2026-09-22",
+      "stars": 187483
     },
     {
       "date": "2026-09-24",
@@ -231,8 +227,8 @@
       "stars": 187600
     },
     {
-      "date": "2026-10-01",
-      "stars": 187630
+      "date": "2026-09-30",
+      "stars": 187620
     },
     {
       "date": "2026-10-02",
@@ -259,8 +255,8 @@
       "stars": 187682
     },
     {
-      "date": "2026-10-09",
-      "stars": 187491
+      "date": "2026-10-08",
+      "stars": 187695
     },
     {
       "date": "2026-10-10",
@@ -287,8 +283,8 @@
       "stars": 187578
     },
     {
-      "date": "2026-10-17",
-      "stars": 187619
+      "date": "2026-10-16",
+      "stars": 187605
     },
     {
       "date": "2026-10-18",
@@ -315,8 +311,8 @@
       "stars": 187712
     },
     {
-      "date": "2026-10-25",
-      "stars": 187736
+      "date": "2026-10-24",
+      "stars": 187722
     },
     {
       "date": "2026-10-26",
@@ -343,8 +339,8 @@
       "stars": 187841
     },
     {
-      "date": "2026-11-02",
-      "stars": 187868
+      "date": "2026-11-01",
+      "stars": 187851
     },
     {
       "date": "2026-11-03",
@@ -367,8 +363,8 @@
       "stars": 187933
     },
     {
-      "date": "2026-11-09",
-      "stars": 187959
+      "date": "2026-11-08",
+      "stars": 187936
     },
     {
       "date": "2026-11-10",
@@ -395,8 +391,8 @@
       "stars": 188031
     },
     {
-      "date": "2026-11-17",
-      "stars": 188071
+      "date": "2026-11-16",
+      "stars": 188050
     },
     {
       "date": "2026-11-18",
@@ -423,8 +419,8 @@
       "stars": 188151
     },
     {
-      "date": "2026-11-25",
-      "stars": 188181
+      "date": "2026-11-24",
+      "stars": 188159
     },
     {
       "date": "2026-11-26",
@@ -437,6 +433,10 @@
     {
       "date": "2026-11-28",
       "stars": 188218
+    },
+    {
+      "date": "2026-11-29",
+      "stars": 188214
     }
   ],
   "links": {

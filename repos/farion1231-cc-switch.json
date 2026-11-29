@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "Rust",
   "languageColor": "#dea584",
-  "stars": 157744,
-  "forks": 10310,
-  "openIssues": 770,
-  "pushedAt": "2026-11-27T15:31:11Z",
+  "stars": 157903,
+  "forks": 10316,
+  "openIssues": 759,
+  "pushedAt": "2026-11-29T09:23:16Z",
   "topics": [
     "ai-tools",
     "claude-code",
@@ -37,12 +37,13 @@
   "starDelta7d": 1630,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/44939412?v=4",
   "languages": {
-    "Rust": 0.64,
+    "Rust": 0.63,
     "TypeScript": 0.36,
     "HTML": 0.01,
     "CSS": 0,
     "JavaScript": 0,
-    "Python": 0
+    "Python": 0,
+    "Handlebars": 0
   },
   "readmeExcerpt": "Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files.",
   "summary": {
@@ -118,12 +119,8 @@
       "stars": 128866
     },
     {
-      "date": "2026-08-29",
-      "stars": 130002
-    },
-    {
-      "date": "2026-08-31",
-      "stars": 130311
+      "date": "2026-08-30",
+      "stars": 130133
     },
     {
       "date": "2026-09-01",
@@ -150,8 +147,8 @@
       "stars": 131248
     },
     {
-      "date": "2026-09-08",
-      "stars": 131628
+      "date": "2026-09-07",
+      "stars": 131435
     },
     {
       "date": "2026-09-09",
@@ -174,8 +171,8 @@
       "stars": 132575
     },
     {
-      "date": "2026-09-15",
-      "stars": 132934
+      "date": "2026-09-14",
+      "stars": 132741
     },
     {
       "date": "2026-09-16",
@@ -202,8 +199,8 @@
       "stars": 133898
     },
     {
-      "date": "2026-09-23",
-      "stars": 135090
+      "date": "2026-09-22",
+      "stars": 134030
     },
     {
       "date": "2026-09-24",
@@ -230,8 +227,8 @@
       "stars": 138429
     },
     {
-      "date": "2026-10-01",
-      "stars": 139255
+      "date": "2026-09-30",
+      "stars": 138939
     },
     {
       "date": "2026-10-02",
@@ -258,8 +255,8 @@
       "stars": 140605
     },
     {
-      "date": "2026-10-09",
-      "stars": 141734
+      "date": "2026-10-08",
+      "stars": 141285
     },
     {
       "date": "2026-10-10",
@@ -286,8 +283,8 @@
       "stars": 144498
     },
     {
-      "date": "2026-10-17",
-      "stars": 145312
+      "date": "2026-10-16",
+      "stars": 144948
     },
     {
       "date": "2026-10-18",
@@ -314,8 +311,8 @@
       "stars": 147849
     },
     {
-      "date": "2026-10-25",
-      "stars": 148433
+      "date": "2026-10-24",
+      "stars": 148150
     },
     {
       "date": "2026-10-26",
@@ -342,8 +339,8 @@
       "stars": 150514
     },
     {
-      "date": "2026-11-02",
-      "stars": 151096
+      "date": "2026-11-01",
+      "stars": 150739
     },
     {
       "date": "2026-11-03",
@@ -366,8 +363,8 @@
       "stars": 152476
     },
     {
-      "date": "2026-11-09",
-      "stars": 152955
+      "date": "2026-11-08",
+      "stars": 152661
     },
     {
       "date": "2026-11-10",
@@ -394,8 +391,8 @@
       "stars": 154523
     },
     {
-      "date": "2026-11-17",
-      "stars": 155108
+      "date": "2026-11-16",
+      "stars": 154817
     },
     {
       "date": "2026-11-18",
@@ -422,8 +419,8 @@
       "stars": 156560
     },
     {
-      "date": "2026-11-25",
-      "stars": 157058
+      "date": "2026-11-24",
+      "stars": 156839
     },
     {
       "date": "2026-11-26",
@@ -436,6 +433,10 @@
     {
       "date": "2026-11-28",
       "stars": 157744
+    },
+    {
+      "date": "2026-11-29",
+      "stars": 157903
     }
   ],
   "links": {

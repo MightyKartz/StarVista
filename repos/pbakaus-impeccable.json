@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "Rust",
   "languageColor": "#dea584",
-  "stars": 118250,
-  "forks": 7079,
-  "openIssues": 78,
-  "pushedAt": "2026-11-28T03:53:52Z",
+  "stars": 118706,
+  "forks": 7109,
+  "openIssues": 81,
+  "pushedAt": "2026-11-29T01:13:39Z",
   "topics": [
     "agent-skills",
     "ai",
@@ -20,10 +20,10 @@
   ],
   "license": "Apache-2.0",
   "activity": "fast-rising",
-  "starDelta7d": 4025,
+  "starDelta7d": 4000,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/43004?v=4",
   "languages": {
-    "Rust": 0.72,
+    "Rust": 0.73,
     "JavaScript": 0.25,
     "TypeScript": 0.01,
     "CSS": 0,
@@ -44,9 +44,19 @@
   },
   "releases": [
     {
+      "tag": "skill-v4.12.0",
+      "name": "Skill 4.12.0",
+      "publishedAt": "2026-11-28T22:11:32Z"
+    },
+    {
       "tag": "engine-v0.1.32",
       "name": "impeccable engine engine-v0.1.32",
       "publishedAt": "2026-11-28T03:30:04Z"
+    },
+    {
+      "tag": "cli-v4.12.0",
+      "name": "CLI 4.12.0",
+      "publishedAt": "2026-11-28T22:04:20Z"
     },
     {
       "tag": "skill-v4.11.1",
@@ -57,16 +67,6 @@
       "tag": "engine-v0.1.31",
       "name": "impeccable engine engine-v0.1.31",
       "publishedAt": "2026-11-26T00:35:11Z"
-    },
-    {
-      "tag": "cli-v4.11.1",
-      "name": "CLI 4.11.1",
-      "publishedAt": "2026-11-26T01:58:12Z"
-    },
-    {
-      "tag": "skill-v4.11.0",
-      "name": "Skill 4.11.0",
-      "publishedAt": "2026-11-24T19:11:40Z"
     }
   ],
   "starHistory": [
@@ -105,6 +105,10 @@
     {
       "date": "2026-11-28",
       "stars": 118250
+    },
+    {
+      "date": "2026-11-29",
+      "stars": 118706
     }
   ],
   "links": {

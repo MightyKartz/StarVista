@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "TypeScript",
   "languageColor": "#3178c6",
-  "stars": 120296,
-  "forks": 10467,
-  "openIssues": 117,
-  "pushedAt": "2026-11-28T07:47:12Z",
+  "stars": 120524,
+  "forks": 10485,
+  "openIssues": 130,
+  "pushedAt": "2026-11-29T07:20:39Z",
   "topics": [
     "ai",
     "ai-agents",
@@ -35,7 +35,7 @@
   ],
   "license": "Apache-2.0",
   "activity": "active",
-  "starDelta7d": 1561,
+  "starDelta7d": 1604,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/683968?v=4",
   "languages": {
     "TypeScript": 0.66,
@@ -196,6 +196,10 @@
     {
       "date": "2026-11-28",
       "stars": 120296
+    },
+    {
+      "date": "2026-11-29",
+      "stars": 120524
     }
   ],
   "links": {

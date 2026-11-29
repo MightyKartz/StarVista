@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "TypeScript",
   "languageColor": "#3178c6",
-  "stars": 143092,
-  "forks": 9156,
-  "openIssues": 10331,
-  "pushedAt": "2026-11-28T10:26:43Z",
+  "stars": 144276,
+  "forks": 9260,
+  "openIssues": 10554,
+  "pushedAt": "2026-11-29T10:23:29Z",
   "topics": [
     "agent-ide",
     "ai-agents",
@@ -35,7 +35,7 @@
   ],
   "license": "MIT",
   "activity": "fast-rising",
-  "starDelta7d": 11702,
+  "starDelta7d": 11927,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/127256420?v=4",
   "languages": {
     "TypeScript": 0.96,
@@ -65,6 +65,11 @@
   },
   "releases": [
     {
+      "tag": "v1.4.282",
+      "name": "v1.4.282",
+      "publishedAt": "2026-11-29T10:14:28Z"
+    },
+    {
       "tag": "v1.4.281",
       "name": "v1.4.281",
       "publishedAt": "2026-11-28T08:15:01Z"
@@ -83,11 +88,6 @@
       "tag": "v1.4.278",
       "name": "v1.4.278",
       "publishedAt": "2026-11-26T10:47:17Z"
-    },
-    {
-      "tag": "v1.4.277",
-      "name": "v1.4.277",
-      "publishedAt": "2026-11-26T00:27:38Z"
     }
   ],
   "starHistory": [
@@ -226,6 +226,10 @@
     {
       "date": "2026-11-28",
       "stars": 143092
+    },
+    {
+      "date": "2026-11-29",
+      "stars": 144276
     }
   ],
   "links": {

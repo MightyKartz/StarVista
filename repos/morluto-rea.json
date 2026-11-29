@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "TypeScript",
   "languageColor": "#3178c6",
-  "stars": 481579,
-  "forks": 116940,
-  "openIssues": 1097,
-  "pushedAt": "2026-11-28T10:04:39Z",
+  "stars": 482672,
+  "forks": 117139,
+  "openIssues": 1120,
+  "pushedAt": "2026-11-29T03:05:33Z",
   "topics": [
     "agent-skills",
     "ai",
@@ -35,7 +35,7 @@
   ],
   "license": "MIT",
   "activity": "active",
-  "starDelta7d": 9604,
+  "starDelta7d": 9416,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/76467478?v=4",
   "languages": {
     "TypeScript": 0.92,
@@ -282,6 +282,10 @@
     {
       "date": "2026-11-28",
       "stars": 481579
+    },
+    {
+      "date": "2026-11-29",
+      "stars": 482672
     }
   ],
   "links": {

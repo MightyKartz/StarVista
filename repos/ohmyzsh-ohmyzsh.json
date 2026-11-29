@@ -3,14 +3,14 @@
   "slug": "ohmyzsh-ohmyzsh",
   "owner": "ohmyzsh",
   "name": "ohmyzsh",
-  "description": "🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+  "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
   "archived": false,
   "primaryLanguage": "Shell",
   "languageColor": null,
-  "stars": 190888,
-  "forks": 27063,
+  "stars": 190878,
+  "forks": 27037,
   "openIssues": 113,
-  "pushedAt": "2026-11-28T04:26:18Z",
+  "pushedAt": "2026-11-28T22:03:57Z",
   "topics": [
     "cli",
     "cli-app",
@@ -30,7 +30,7 @@
   ],
   "license": "MIT",
   "activity": "active",
-  "starDelta7d": 174,
+  "starDelta7d": 91,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/22552083?v=4",
   "languages": {
     "Shell": 0.99,
@@ -40,7 +40,7 @@
   "readmeExcerpt": "Oh My Zsh is an open source, community-driven framework for managing your zsh configuration.",
   "summary": {
     "mode": "template",
-    "text": "ohmyzsh is a Shell project focused on 🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community. It is tagged with cli, cli-app, and oh-my-zsh."
+    "text": "ohmyzsh is a Shell project focused on 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. It is tagged with cli, cli-app, and oh-my-zsh."
   },
   "releases": [],
   "starHistory": [
@@ -85,12 +85,8 @@
       "stars": 189316
     },
     {
-      "date": "2026-08-29",
-      "stars": 189429
-    },
-    {
-      "date": "2026-08-31",
-      "stars": 189466
+      "date": "2026-08-30",
+      "stars": 189451
     },
     {
       "date": "2026-09-01",
@@ -117,8 +113,8 @@
       "stars": 189568
     },
     {
-      "date": "2026-09-08",
-      "stars": 189625
+      "date": "2026-09-07",
+      "stars": 189606
     },
     {
       "date": "2026-09-09",
@@ -141,8 +137,8 @@
       "stars": 189703
     },
     {
-      "date": "2026-09-15",
-      "stars": 189727
+      "date": "2026-09-14",
+      "stars": 189707
     },
     {
       "date": "2026-09-16",
@@ -169,8 +165,8 @@
       "stars": 189855
     },
     {
-      "date": "2026-09-23",
-      "stars": 189888
+      "date": "2026-09-22",
+      "stars": 189874
     },
     {
       "date": "2026-09-24",
@@ -197,8 +193,8 @@
       "stars": 189985
     },
     {
-      "date": "2026-10-01",
-      "stars": 190018
+      "date": "2026-09-30",
+      "stars": 189998
     },
     {
       "date": "2026-10-02",
@@ -225,8 +221,8 @@
       "stars": 190206
     },
     {
-      "date": "2026-10-09",
-      "stars": 190046
+      "date": "2026-10-08",
+      "stars": 190227
     },
     {
       "date": "2026-10-10",
@@ -253,8 +249,8 @@
       "stars": 190026
     },
     {
-      "date": "2026-10-17",
-      "stars": 190048
+      "date": "2026-10-16",
+      "stars": 190037
     },
     {
       "date": "2026-10-18",
@@ -281,8 +277,8 @@
       "stars": 190134
     },
     {
-      "date": "2026-10-25",
-      "stars": 190150
+      "date": "2026-10-24",
+      "stars": 190141
     },
     {
       "date": "2026-10-26",
@@ -309,8 +305,8 @@
       "stars": 190256
     },
     {
-      "date": "2026-11-02",
-      "stars": 190287
+      "date": "2026-11-01",
+      "stars": 190277
     },
     {
       "date": "2026-11-03",
@@ -333,8 +329,8 @@
       "stars": 190339
     },
     {
-      "date": "2026-11-09",
-      "stars": 190379
+      "date": "2026-11-08",
+      "stars": 190361
     },
     {
       "date": "2026-11-10",
@@ -361,7 +357,7 @@
       "stars": 190647
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-11-16",
       "stars": 190645
     },
     {
@@ -389,8 +385,8 @@
       "stars": 190872
     },
     {
-      "date": "2026-11-25",
-      "stars": 190861
+      "date": "2026-11-24",
+      "stars": 190802
     },
     {
       "date": "2026-11-26",
@@ -403,6 +399,10 @@
     {
       "date": "2026-11-28",
       "stars": 190888
+    },
+    {
+      "date": "2026-11-29",
+      "stars": 190878
     }
   ],
   "links": {
