@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "Go",
   "languageColor": "#00add8",
-  "stars": 123607,
-  "forks": 7234,
-  "openIssues": 121,
-  "pushedAt": "2026-11-29T10:23:06Z",
+  "stars": 123823,
+  "forks": 7247,
+  "openIssues": 122,
+  "pushedAt": "2026-11-30T06:19:05Z",
   "topics": [
     "ai",
     "anthropic",
@@ -25,17 +25,17 @@
   ],
   "license": "Apache-2.0",
   "activity": "active",
-  "starDelta7d": 1562,
+  "starDelta7d": 1549,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/104168679?v=4",
   "languages": {
-    "Go": 0.5,
-    "JavaScript": 0.26,
+    "Go": 0.51,
+    "JavaScript": 0.25,
     "TypeScript": 0.14,
-    "Python": 0.1,
+    "Python": 0.09,
+    "HTML": 0.01,
     "Shell": 0,
     "PowerShell": 0,
     "PLpgSQL": 0,
-    "HTML": 0,
     "CSS": 0,
     "Dockerfile": 0
   },
@@ -46,29 +46,29 @@
   },
   "releases": [
     {
+      "tag": "v5.1.0",
+      "name": "Caveman 5.1.0",
+      "publishedAt": "2026-11-30T05:32:43Z"
+    },
+    {
+      "tag": "bin-v5.1.0",
+      "name": "bin-v5.1.0",
+      "publishedAt": "2026-11-30T05:09:54Z"
+    },
+    {
+      "tag": "v5.0.0",
+      "name": "Caveman 5.0.0",
+      "publishedAt": "2026-11-29T11:20:55Z"
+    },
+    {
+      "tag": "bin-v5.0.0",
+      "name": "bin-v5.0.0",
+      "publishedAt": "2026-11-29T10:46:47Z"
+    },
+    {
       "tag": "v4.2.0",
       "name": "Caveman 4.2.0",
       "publishedAt": "2026-11-22T07:10:51Z"
-    },
-    {
-      "tag": "middleware-ts-v1.2.0",
-      "name": "@caveman-ai/middleware 1.2.0",
-      "publishedAt": "2026-11-22T06:45:04Z"
-    },
-    {
-      "tag": "bin-v4.2.0",
-      "name": "bin-v4.2.0",
-      "publishedAt": "2026-11-22T06:54:00Z"
-    },
-    {
-      "tag": "v4.1.0",
-      "name": "Caveman 4.1.0",
-      "publishedAt": "2026-11-08T04:17:28Z"
-    },
-    {
-      "tag": "middleware-ts-v1.1.0",
-      "name": "@caveman-ai/middleware 1.1.0",
-      "publishedAt": "2026-11-08T04:09:41Z"
     }
   ],
   "starHistory": [
@@ -133,10 +133,6 @@
       "stars": 105273
     },
     {
-      "date": "2026-09-14",
-      "stars": 105442
-    },
-    {
       "date": "2026-09-15",
       "stars": 105646
     },
@@ -163,6 +159,10 @@
     {
       "date": "2026-09-21",
       "stars": 107052
+    },
+    {
+      "date": "2026-09-22",
+      "stars": 107236
     },
     {
       "date": "2026-09-23",
@@ -253,10 +253,6 @@
       "stars": 111583
     },
     {
-      "date": "2026-10-15",
-      "stars": 111990
-    },
-    {
       "date": "2026-10-16",
       "stars": 112801
     },
@@ -341,6 +337,10 @@
       "stars": 117607
     },
     {
+      "date": "2026-11-06",
+      "stars": 117865
+    },
+    {
       "date": "2026-11-07",
       "stars": 118060
     },
@@ -371,10 +371,6 @@
     {
       "date": "2026-11-14",
       "stars": 119757
-    },
-    {
-      "date": "2026-11-15",
-      "stars": 120240
     },
     {
       "date": "2026-11-16",
@@ -431,6 +427,10 @@
     {
       "date": "2026-11-29",
       "stars": 123607
+    },
+    {
+      "date": "2026-11-30",
+      "stars": 123823
     }
   ],
   "links": {

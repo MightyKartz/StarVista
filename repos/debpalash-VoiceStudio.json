@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "Python",
   "languageColor": "#3572a5",
-  "stars": 120039,
-  "forks": 13397,
-  "openIssues": 17,
-  "pushedAt": "2026-11-29T06:30:22Z",
+  "stars": 120629,
+  "forks": 13455,
+  "openIssues": 26,
+  "pushedAt": "2026-11-30T11:16:58Z",
   "topics": [
     "ai",
     "audiobook",
@@ -34,7 +34,7 @@
   ],
   "license": "AGPL-3.0",
   "activity": "fast-rising",
-  "starDelta7d": 3874,
+  "starDelta7d": 3800,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4",
   "languages": {
     "Python": 0.55,
@@ -138,6 +138,10 @@
     {
       "date": "2026-11-29",
       "stars": 120039
+    },
+    {
+      "date": "2026-11-30",
+      "stars": 120629
     }
   ],
   "links": {

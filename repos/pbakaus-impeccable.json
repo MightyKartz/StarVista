@@ -7,9 +7,9 @@
   "archived": false,
   "primaryLanguage": "Rust",
   "languageColor": "#dea584",
-  "stars": 118706,
-  "forks": 7109,
-  "openIssues": 81,
+  "stars": 119251,
+  "forks": 7147,
+  "openIssues": 84,
   "pushedAt": "2026-11-29T01:13:39Z",
   "topics": [
     "agent-skills",
@@ -20,7 +20,7 @@
   ],
   "license": "Apache-2.0",
   "activity": "fast-rising",
-  "starDelta7d": 4000,
+  "starDelta7d": 3961,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/43004?v=4",
   "languages": {
     "Rust": 0.73,
@@ -109,6 +109,10 @@
     {
       "date": "2026-11-29",
       "stars": 118706
+    },
+    {
+      "date": "2026-11-30",
+      "stars": 119251
     }
   ],
   "links": {

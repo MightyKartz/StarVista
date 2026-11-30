@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "TypeScript",
   "languageColor": "#3178c6",
-  "stars": 482672,
-  "forks": 117139,
-  "openIssues": 1120,
-  "pushedAt": "2026-11-29T03:05:33Z",
+  "stars": 484098,
+  "forks": 117384,
+  "openIssues": 1085,
+  "pushedAt": "2026-11-30T11:34:52Z",
   "topics": [
     "agent-skills",
     "ai",
@@ -35,7 +35,7 @@
   ],
   "license": "MIT",
   "activity": "active",
-  "starDelta7d": 9416,
+  "starDelta7d": 9289,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/76467478?v=4",
   "languages": {
     "TypeScript": 0.92,
@@ -65,6 +65,11 @@
   },
   "releases": [
     {
+      "tag": "rea-agents-7.0.0",
+      "name": "rea-agents: v7.0.0",
+      "publishedAt": "2026-11-30T04:45:17Z"
+    },
+    {
       "tag": "rea-agents-6.10.1",
       "name": "rea-agents: v6.10.1",
       "publishedAt": "2026-11-20T05:30:51Z"
@@ -83,11 +88,6 @@
       "tag": "rea-agents-6.8.0",
       "name": "rea-agents: v6.8.0",
       "publishedAt": "2026-10-25T08:36:02Z"
-    },
-    {
-      "tag": "rea-agents-6.7.0",
-      "name": "rea-agents: v6.7.0",
-      "publishedAt": "2026-10-18T07:45:18Z"
     }
   ],
   "starHistory": [
@@ -286,6 +286,10 @@
     {
       "date": "2026-11-29",
       "stars": 482672
+    },
+    {
+      "date": "2026-11-30",
+      "stars": 484098
     }
   ],
   "links": {
