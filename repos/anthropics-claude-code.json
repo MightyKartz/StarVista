@@ -7,14 +7,14 @@
   "archived": false,
   "primaryLanguage": "TypeScript",
   "languageColor": "#3178c6",
-  "stars": 157571,
-  "forks": 25114,
-  "openIssues": 16023,
-  "pushedAt": "2026-11-30T07:02:03Z",
+  "stars": 157770,
+  "forks": 25130,
+  "openIssues": 16049,
+  "pushedAt": "2026-12-01T07:23:19Z",
   "topics": [],
   "license": null,
   "activity": "active",
-  "starDelta7d": 807,
+  "starDelta7d": 876,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/76263028?v=4",
   "languages": {
     "TypeScript": 0.99,
@@ -28,6 +28,11 @@
     "text": "claude-code is a TypeScript project focused on Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands."
   },
   "releases": [
+    {
+      "tag": "v2.1.333",
+      "name": "v2.1.333",
+      "publishedAt": "2026-11-30T22:30:49Z"
+    },
     {
       "tag": "v2.1.332",
       "name": "v2.1.332",
@@ -47,11 +52,6 @@
       "tag": "v2.1.329",
       "name": "v2.1.329",
       "publishedAt": "2026-11-19T22:14:41Z"
-    },
-    {
-      "tag": "v2.1.328",
-      "name": "v2.1.328",
-      "publishedAt": "2026-11-19T01:14:04Z"
     }
   ],
   "starHistory": [
@@ -96,10 +96,6 @@
       "stars": 142577
     },
     {
-      "date": "2026-08-31",
-      "stars": 143512
-    },
-    {
       "date": "2026-09-01",
       "stars": 143617
     },
@@ -120,8 +116,8 @@
       "stars": 144115
     },
     {
-      "date": "2026-09-07",
-      "stars": 144309
+      "date": "2026-09-06",
+      "stars": 144202
     },
     {
       "date": "2026-09-08",
@@ -148,8 +144,8 @@
       "stars": 144880
     },
     {
-      "date": "2026-09-15",
-      "stars": 145097
+      "date": "2026-09-14",
+      "stars": 144961
     },
     {
       "date": "2026-09-16",
@@ -172,8 +168,8 @@
       "stars": 146835
     },
     {
-      "date": "2026-09-22",
-      "stars": 147533
+      "date": "2026-09-21",
+      "stars": 147311
     },
     {
       "date": "2026-09-23",
@@ -196,8 +192,8 @@
       "stars": 148261
     },
     {
-      "date": "2026-09-29",
-      "stars": 148522
+      "date": "2026-09-28",
+      "stars": 148399
     },
     {
       "date": "2026-09-30",
@@ -224,8 +220,8 @@
       "stars": 149453
     },
     {
-      "date": "2026-10-07",
-      "stars": 149679
+      "date": "2026-10-06",
+      "stars": 149557
     },
     {
       "date": "2026-10-08",
@@ -248,8 +244,8 @@
       "stars": 150301
     },
     {
-      "date": "2026-10-14",
-      "stars": 150710
+      "date": "2026-10-13",
+      "stars": 150525
     },
     {
       "date": "2026-10-15",
@@ -276,8 +272,8 @@
       "stars": 152804
     },
     {
-      "date": "2026-10-22",
-      "stars": 152799
+      "date": "2026-10-21",
+      "stars": 152701
     },
     {
       "date": "2026-10-23",
@@ -300,8 +296,8 @@
       "stars": 153504
     },
     {
-      "date": "2026-10-29",
-      "stars": 153791
+      "date": "2026-10-28",
+      "stars": 153659
     },
     {
       "date": "2026-10-30",
@@ -324,8 +320,8 @@
       "stars": 154356
     },
     {
-      "date": "2026-11-05",
-      "stars": 154597
+      "date": "2026-11-04",
+      "stars": 154469
     },
     {
       "date": "2026-11-06",
@@ -352,8 +348,8 @@
       "stars": 155242
     },
     {
-      "date": "2026-11-13",
-      "stars": 155500
+      "date": "2026-11-12",
+      "stars": 155392
     },
     {
       "date": "2026-11-14",
@@ -376,8 +372,8 @@
       "stars": 156104
     },
     {
-      "date": "2026-11-20",
-      "stars": 156390
+      "date": "2026-11-19",
+      "stars": 156236
     },
     {
       "date": "2026-11-21",
@@ -400,8 +396,8 @@
       "stars": 157010
     },
     {
-      "date": "2026-11-27",
-      "stars": 157268
+      "date": "2026-11-26",
+      "stars": 157153
     },
     {
       "date": "2026-11-28",
@@ -414,6 +410,10 @@
     {
       "date": "2026-11-30",
       "stars": 157571
+    },
+    {
+      "date": "2026-12-01",
+      "stars": 157770
     }
   ],
   "links": {

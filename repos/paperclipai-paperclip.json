@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "TypeScript",
   "languageColor": "#3178c6",
-  "stars": 118337,
-  "forks": 19710,
-  "openIssues": 6895,
-  "pushedAt": "2026-11-30T10:17:01Z",
+  "stars": 118680,
+  "forks": 19765,
+  "openIssues": 6801,
+  "pushedAt": "2026-12-01T19:11:08Z",
   "topics": [
     "acpx",
     "agent-orchestration",
@@ -35,7 +35,7 @@
   ],
   "license": "MIT",
   "activity": "active",
-  "starDelta7d": 2211,
+  "starDelta7d": 2109,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/264498616?v=4",
   "languages": {
     "TypeScript": 0.92,
@@ -287,6 +287,10 @@
     {
       "date": "2026-11-30",
       "stars": 118337
+    },
+    {
+      "date": "2026-12-01",
+      "stars": 118680
     }
   ],
   "links": {

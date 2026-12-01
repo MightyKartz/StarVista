@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "TypeScript",
   "languageColor": "#3178c6",
-  "stars": 120754,
-  "forks": 10507,
-  "openIssues": 107,
-  "pushedAt": "2026-11-30T00:44:01Z",
+  "stars": 121143,
+  "forks": 10550,
+  "openIssues": 83,
+  "pushedAt": "2026-12-01T19:00:45Z",
   "topics": [
     "ai",
     "ai-agents",
@@ -35,16 +35,16 @@
   ],
   "license": "Apache-2.0",
   "activity": "active",
-  "starDelta7d": 1565,
+  "starDelta7d": 1704,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/683968?v=4",
   "languages": {
     "TypeScript": 0.66,
     "JavaScript": 0.29,
     "Python": 0.03,
     "HTML": 0,
+    "Swift": 0,
     "Shell": 0,
     "CSS": 0,
-    "Swift": 0,
     "Dockerfile": 0,
     "Java": 0,
     "C++": 0,
@@ -63,6 +63,16 @@
   },
   "releases": [
     {
+      "tag": "v17.1.3",
+      "name": "v17.1.3",
+      "publishedAt": "2026-12-01T18:58:02Z"
+    },
+    {
+      "tag": "v17.1.2",
+      "name": "v17.1.2",
+      "publishedAt": "2026-11-30T22:41:31Z"
+    },
+    {
       "tag": "v17.1.1",
       "name": "v17.1.1",
       "publishedAt": "2026-11-29T23:50:38Z"
@@ -76,16 +86,6 @@
       "tag": "v17.0.2",
       "name": "v17.0.2",
       "publishedAt": "2026-11-26T20:45:45Z"
-    },
-    {
-      "tag": "v17.0.1",
-      "name": "v17.0.1",
-      "publishedAt": "2026-11-26T18:46:57Z"
-    },
-    {
-      "tag": "v17.0.0",
-      "name": "v17.0.0",
-      "publishedAt": "2026-11-26T04:56:41Z"
     }
   ],
   "starHistory": [
@@ -204,6 +204,10 @@
     {
       "date": "2026-11-30",
       "stars": 120754
+    },
+    {
+      "date": "2026-12-01",
+      "stars": 121143
     }
   ],
   "links": {

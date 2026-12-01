@@ -3,14 +3,14 @@
   "slug": "firecrawl-firecrawl",
   "owner": "firecrawl",
   "name": "firecrawl",
-  "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
   "archived": false,
   "primaryLanguage": "TypeScript",
   "languageColor": "#3178c6",
-  "stars": 213342,
-  "forks": 11342,
-  "openIssues": 844,
-  "pushedAt": "2026-11-30T09:53:27Z",
+  "stars": 214358,
+  "forks": 11408,
+  "openIssues": 859,
+  "pushedAt": "2026-12-01T13:06:34Z",
   "topics": [
     "ai",
     "ai-agents",
@@ -34,12 +34,12 @@
   ],
   "license": "AGPL-3.0",
   "activity": "active",
-  "starDelta7d": 5934,
+  "starDelta7d": 5945,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/135057108?v=4",
   "languages": {
-    "TypeScript": 0.55,
+    "TypeScript": 0.54,
     "Python": 0.17,
-    "Rust": 0.09,
+    "Rust": 0.1,
     "Java": 0.05,
     "PHP": 0.04,
     "Go": 0.03,
@@ -59,7 +59,7 @@
   "readmeExcerpt": "<img src=\"https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawllogo.png\" height=\"200\" >",
   "summary": {
     "mode": "template",
-    "text": "firecrawl is a TypeScript project focused on Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. It is tagged with ai, ai-agents, and ai-crawler."
+    "text": "firecrawl is a TypeScript project focused on Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. It is tagged with ai, ai-agents, and ai-crawler."
   },
   "releases": [
     {
@@ -130,10 +130,6 @@
       "stars": 171007
     },
     {
-      "date": "2026-08-31",
-      "stars": 174576
-    },
-    {
       "date": "2026-09-01",
       "stars": 174985
     },
@@ -154,8 +150,8 @@
       "stars": 176621
     },
     {
-      "date": "2026-09-07",
-      "stars": 177386
+      "date": "2026-09-06",
+      "stars": 176996
     },
     {
       "date": "2026-09-08",
@@ -182,8 +178,8 @@
       "stars": 179653
     },
     {
-      "date": "2026-09-15",
-      "stars": 180555
+      "date": "2026-09-14",
+      "stars": 180133
     },
     {
       "date": "2026-09-16",
@@ -206,8 +202,8 @@
       "stars": 182372
     },
     {
-      "date": "2026-09-22",
-      "stars": 183086
+      "date": "2026-09-21",
+      "stars": 182700
     },
     {
       "date": "2026-09-23",
@@ -230,8 +226,8 @@
       "stars": 185251
     },
     {
-      "date": "2026-09-29",
-      "stars": 186250
+      "date": "2026-09-28",
+      "stars": 185686
     },
     {
       "date": "2026-09-30",
@@ -258,8 +254,8 @@
       "stars": 188717
     },
     {
-      "date": "2026-10-07",
-      "stars": 189294
+      "date": "2026-10-06",
+      "stars": 189015
     },
     {
       "date": "2026-10-08",
@@ -282,8 +278,8 @@
       "stars": 190649
     },
     {
-      "date": "2026-10-14",
-      "stars": 191319
+      "date": "2026-10-13",
+      "stars": 190979
     },
     {
       "date": "2026-10-15",
@@ -310,8 +306,8 @@
       "stars": 193182
     },
     {
-      "date": "2026-10-22",
-      "stars": 194016
+      "date": "2026-10-21",
+      "stars": 193593
     },
     {
       "date": "2026-10-23",
@@ -334,8 +330,8 @@
       "stars": 195793
     },
     {
-      "date": "2026-10-29",
-      "stars": 196522
+      "date": "2026-10-28",
+      "stars": 196189
     },
     {
       "date": "2026-10-30",
@@ -358,8 +354,8 @@
       "stars": 198138
     },
     {
-      "date": "2026-11-05",
-      "stars": 198769
+      "date": "2026-11-04",
+      "stars": 198440
     },
     {
       "date": "2026-11-06",
@@ -386,8 +382,8 @@
       "stars": 200685
     },
     {
-      "date": "2026-11-13",
-      "stars": 201390
+      "date": "2026-11-12",
+      "stars": 201069
     },
     {
       "date": "2026-11-14",
@@ -410,8 +406,8 @@
       "stars": 202742
     },
     {
-      "date": "2026-11-20",
-      "stars": 204667
+      "date": "2026-11-19",
+      "stars": 203493
     },
     {
       "date": "2026-11-21",
@@ -434,8 +430,8 @@
       "stars": 209475
     },
     {
-      "date": "2026-11-27",
-      "stars": 211265
+      "date": "2026-11-26",
+      "stars": 210467
     },
     {
       "date": "2026-11-28",
@@ -448,6 +444,10 @@
     {
       "date": "2026-11-30",
       "stars": 213342
+    },
+    {
+      "date": "2026-12-01",
+      "stars": 214358
     }
   ],
   "links": {

@@ -7,24 +7,25 @@
   "archived": false,
   "primaryLanguage": "C",
   "languageColor": "#555555",
-  "stars": 156154,
-  "forks": 14299,
-  "openIssues": 2966,
-  "pushedAt": "2026-11-26T20:25:25Z",
+  "stars": 156273,
+  "forks": 14319,
+  "openIssues": 2965,
+  "pushedAt": "2026-11-30T22:17:06Z",
   "topics": [
     "android",
     "c",
+    "camera",
     "ffmpeg",
-    "genyteam-system",
     "libav",
     "mirroring",
     "recording",
     "screen",
-    "sdl2"
+    "sdl3",
+    "virtualdisplay"
   ],
   "license": "Apache-2.0",
   "activity": "active",
-  "starDelta7d": 697,
+  "starDelta7d": 726,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/3427627?v=4",
   "languages": {
     "C": 0.65,
@@ -39,7 +40,7 @@
   "readmeExcerpt": "> [!WARNING] > This GitHub repo ( ) is the only official source for the project. Do not download releases from random websites, even if their name contains scrcpy.",
   "summary": {
     "mode": "template",
-    "text": "scrcpy is a C project focused on Display and control your Android device. It is tagged with android, c, and ffmpeg."
+    "text": "scrcpy is a C project focused on Display and control your Android device. It is tagged with android, c, and camera."
   },
   "releases": [
     {
@@ -110,10 +111,6 @@
       "stars": 148091
     },
     {
-      "date": "2026-08-31",
-      "stars": 148600
-    },
-    {
       "date": "2026-09-01",
       "stars": 148647
     },
@@ -134,8 +131,8 @@
       "stars": 148916
     },
     {
-      "date": "2026-09-07",
-      "stars": 149049
+      "date": "2026-09-06",
+      "stars": 148966
     },
     {
       "date": "2026-09-08",
@@ -162,8 +159,8 @@
       "stars": 149500
     },
     {
-      "date": "2026-09-15",
-      "stars": 149653
+      "date": "2026-09-14",
+      "stars": 149578
     },
     {
       "date": "2026-09-16",
@@ -186,8 +183,8 @@
       "stars": 150040
     },
     {
-      "date": "2026-09-22",
-      "stars": 150167
+      "date": "2026-09-21",
+      "stars": 150106
     },
     {
       "date": "2026-09-23",
@@ -210,8 +207,8 @@
       "stars": 150488
     },
     {
-      "date": "2026-09-29",
-      "stars": 150603
+      "date": "2026-09-28",
+      "stars": 150541
     },
     {
       "date": "2026-09-30",
@@ -238,8 +235,8 @@
       "stars": 151032
     },
     {
-      "date": "2026-10-07",
-      "stars": 151460
+      "date": "2026-10-06",
+      "stars": 151262
     },
     {
       "date": "2026-10-08",
@@ -262,8 +259,8 @@
       "stars": 151914
     },
     {
-      "date": "2026-10-14",
-      "stars": 152095
+      "date": "2026-10-13",
+      "stars": 152008
     },
     {
       "date": "2026-10-15",
@@ -290,8 +287,8 @@
       "stars": 152587
     },
     {
-      "date": "2026-10-22",
-      "stars": 152813
+      "date": "2026-10-21",
+      "stars": 152687
     },
     {
       "date": "2026-10-23",
@@ -314,8 +311,8 @@
       "stars": 153261
     },
     {
-      "date": "2026-10-29",
-      "stars": 153435
+      "date": "2026-10-28",
+      "stars": 153355
     },
     {
       "date": "2026-10-30",
@@ -338,8 +335,8 @@
       "stars": 153895
     },
     {
-      "date": "2026-11-05",
-      "stars": 154082
+      "date": "2026-11-04",
+      "stars": 153986
     },
     {
       "date": "2026-11-06",
@@ -366,8 +363,8 @@
       "stars": 154548
     },
     {
-      "date": "2026-11-13",
-      "stars": 154708
+      "date": "2026-11-12",
+      "stars": 154629
     },
     {
       "date": "2026-11-14",
@@ -390,8 +387,8 @@
       "stars": 155124
     },
     {
-      "date": "2026-11-20",
-      "stars": 155257
+      "date": "2026-11-19",
+      "stars": 155188
     },
     {
       "date": "2026-11-21",
@@ -414,8 +411,8 @@
       "stars": 155664
     },
     {
-      "date": "2026-11-27",
-      "stars": 155903
+      "date": "2026-11-26",
+      "stars": 155788
     },
     {
       "date": "2026-11-28",
@@ -428,6 +425,10 @@
     {
       "date": "2026-11-30",
       "stars": 156154
+    },
+    {
+      "date": "2026-12-01",
+      "stars": 156273
     }
   ],
   "links": {

@@ -3,18 +3,24 @@
   "slug": "garrytan-gstack",
   "owner": "garrytan",
   "name": "gstack",
-  "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+  "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
   "archived": false,
   "primaryLanguage": "TypeScript",
   "languageColor": "#3178c6",
-  "stars": 143074,
-  "forks": 21100,
+  "stars": 143179,
+  "forks": 21114,
   "openIssues": 38,
-  "pushedAt": "2026-11-30T10:28:49Z",
-  "topics": [],
+  "pushedAt": "2026-12-01T18:52:34Z",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "code-review",
+    "codex"
+  ],
   "license": "MIT",
   "activity": "active",
-  "starDelta7d": 647,
+  "starDelta7d": 654,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/19957?v=4",
   "languages": {
     "TypeScript": 0.91,
@@ -29,12 +35,22 @@
     "PLpgSQL": 0,
     "Awk": 0
   },
-  "readmeExcerpt": "gstack turns Claude Code (and other coding agents) into a virtual engineering team: a CEO who rethinks the product, an eng manager who locks architecture, a designer who catches AI slop, a reviewer who looks for production bugs, a QA lead who opens a real browser, a security officer who runs OWASP + STRIDE audits, and a release engineer who ships the PR. All slash commands, all Markdown, all free, MIT license.",
+  "readmeExcerpt": "gstack: ship agent-written code you can trust. Review that catches blocking bugs, a guard that catches destructive commands, and a PR that carries its own evidence. gstack tests itself in public against the same model running without it, and deletes the skills that lose.",
   "summary": {
     "mode": "template",
-    "text": "gstack is a TypeScript project focused on Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA."
+    "text": "gstack is a TypeScript project focused on Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. It is tagged with agent-skills, ai-agents, and claude-code."
   },
   "releases": [
+    {
+      "tag": "v1.106.1.0",
+      "name": "gstack v1.106.1.0",
+      "publishedAt": "2026-12-01T14:03:20Z"
+    },
+    {
+      "tag": "v1.105.4.0",
+      "name": "gstack v1.105.4.0",
+      "publishedAt": "2026-11-30T14:06:38Z"
+    },
     {
       "tag": "v1.105.3.0",
       "name": "gstack v1.105.3.0",
@@ -49,16 +65,6 @@
       "tag": "v1.104.2.0",
       "name": "gstack v1.104.2.0",
       "publishedAt": "2026-11-28T08:12:49Z"
-    },
-    {
-      "tag": "v1.104.1.0",
-      "name": "gstack v1.104.1.0",
-      "publishedAt": "2026-11-27T07:07:14Z"
-    },
-    {
-      "tag": "v1.104.0.0",
-      "name": "gstack v1.104.0.0",
-      "publishedAt": "2026-11-26T06:58:40Z"
     }
   ],
   "starHistory": [
@@ -103,10 +109,6 @@
       "stars": 129219
     },
     {
-      "date": "2026-08-31",
-      "stars": 130519
-    },
-    {
       "date": "2026-09-01",
       "stars": 130683
     },
@@ -127,8 +129,8 @@
       "stars": 131409
     },
     {
-      "date": "2026-09-07",
-      "stars": 131831
+      "date": "2026-09-06",
+      "stars": 131603
     },
     {
       "date": "2026-09-08",
@@ -155,8 +157,8 @@
       "stars": 132794
     },
     {
-      "date": "2026-09-15",
-      "stars": 133118
+      "date": "2026-09-14",
+      "stars": 132924
     },
     {
       "date": "2026-09-16",
@@ -179,8 +181,8 @@
       "stars": 133728
     },
     {
-      "date": "2026-09-22",
-      "stars": 133882
+      "date": "2026-09-21",
+      "stars": 133816
     },
     {
       "date": "2026-09-23",
@@ -203,8 +205,8 @@
       "stars": 134293
     },
     {
-      "date": "2026-09-29",
-      "stars": 134448
+      "date": "2026-09-28",
+      "stars": 134363
     },
     {
       "date": "2026-09-30",
@@ -231,8 +233,8 @@
       "stars": 135256
     },
     {
-      "date": "2026-10-07",
-      "stars": 135602
+      "date": "2026-10-06",
+      "stars": 135432
     },
     {
       "date": "2026-10-08",
@@ -255,8 +257,8 @@
       "stars": 136078
     },
     {
-      "date": "2026-10-14",
-      "stars": 136342
+      "date": "2026-10-13",
+      "stars": 136215
     },
     {
       "date": "2026-10-15",
@@ -283,8 +285,8 @@
       "stars": 137000
     },
     {
-      "date": "2026-10-22",
-      "stars": 137237
+      "date": "2026-10-21",
+      "stars": 137112
     },
     {
       "date": "2026-10-23",
@@ -307,8 +309,8 @@
       "stars": 137863
     },
     {
-      "date": "2026-10-29",
-      "stars": 138102
+      "date": "2026-10-28",
+      "stars": 137988
     },
     {
       "date": "2026-10-30",
@@ -331,8 +333,8 @@
       "stars": 138744
     },
     {
-      "date": "2026-11-05",
-      "stars": 139561
+      "date": "2026-11-04",
+      "stars": 138990
     },
     {
       "date": "2026-11-06",
@@ -359,8 +361,8 @@
       "stars": 141152
     },
     {
-      "date": "2026-11-13",
-      "stars": 141418
+      "date": "2026-11-12",
+      "stars": 141306
     },
     {
       "date": "2026-11-14",
@@ -383,8 +385,8 @@
       "stars": 141961
     },
     {
-      "date": "2026-11-20",
-      "stars": 142175
+      "date": "2026-11-19",
+      "stars": 142060
     },
     {
       "date": "2026-11-21",
@@ -407,8 +409,8 @@
       "stars": 142618
     },
     {
-      "date": "2026-11-27",
-      "stars": 142772
+      "date": "2026-11-26",
+      "stars": 142699
     },
     {
       "date": "2026-11-28",
@@ -421,6 +423,10 @@
     {
       "date": "2026-11-30",
       "stars": 143074
+    },
+    {
+      "date": "2026-12-01",
+      "stars": 143179
     }
   ],
   "links": {

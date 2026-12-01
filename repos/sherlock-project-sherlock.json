@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "Python",
   "languageColor": "#3572a5",
-  "stars": 119462,
-  "forks": 13613,
-  "openIssues": 429,
-  "pushedAt": "2026-11-30T05:15:54Z",
+  "stars": 120008,
+  "forks": 13653,
+  "openIssues": 455,
+  "pushedAt": "2026-12-01T05:17:52Z",
   "topics": [
     "cli",
     "cti",
@@ -31,7 +31,7 @@
   ],
   "license": "MIT",
   "activity": "active",
-  "starDelta7d": 3408,
+  "starDelta7d": 3271,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/48293496?v=4",
   "languages": {
     "Python": 0.97,
@@ -124,6 +124,10 @@
     {
       "date": "2026-11-30",
       "stars": 119462
+    },
+    {
+      "date": "2026-12-01",
+      "stars": 120008
     }
   ],
   "links": {

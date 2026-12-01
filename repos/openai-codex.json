@@ -7,14 +7,14 @@
   "archived": false,
   "primaryLanguage": "Rust",
   "languageColor": "#dea584",
-  "stars": 136856,
-  "forks": 21684,
-  "openIssues": 28979,
-  "pushedAt": "2026-11-30T09:41:32Z",
+  "stars": 136999,
+  "forks": 21702,
+  "openIssues": 29160,
+  "pushedAt": "2026-12-01T19:14:14Z",
   "topics": [],
   "license": "Apache-2.0",
   "activity": "active",
-  "starDelta7d": 662,
+  "starDelta7d": 701,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
   "languages": {
     "Rust": 0.97,
@@ -40,29 +40,29 @@
   },
   "releases": [
     {
-      "tag": "rust-v0.174.0-alpha.9",
-      "name": "0.174.0-alpha.9",
-      "publishedAt": "2026-11-27T16:56:00Z"
+      "tag": "rust-v0.174.0-alpha.15",
+      "name": "0.174.0-alpha.15",
+      "publishedAt": "2026-12-01T17:24:17Z"
     },
     {
-      "tag": "rust-v0.174.0-alpha.8",
-      "name": "0.174.0-alpha.8",
-      "publishedAt": "2026-11-26T21:56:07Z"
+      "tag": "rust-v0.174.0-alpha.14",
+      "name": "0.174.0-alpha.14",
+      "publishedAt": "2026-12-01T08:10:00Z"
     },
     {
-      "tag": "rust-v0.174.0-alpha.7",
-      "name": "0.174.0-alpha.7",
-      "publishedAt": "2026-11-26T04:36:47Z"
+      "tag": "rust-v0.174.0-alpha.13",
+      "name": "0.174.0-alpha.13",
+      "publishedAt": "2026-12-01T05:42:11Z"
     },
     {
-      "tag": "rust-v0.174.0-alpha.6",
-      "name": "0.174.0-alpha.6",
-      "publishedAt": "2026-11-25T19:35:37Z"
+      "tag": "rust-v0.174.0-alpha.12",
+      "name": "0.174.0-alpha.12",
+      "publishedAt": "2026-12-01T03:32:04Z"
     },
     {
-      "tag": "rust-v0.174.0-alpha.5",
-      "name": "0.174.0-alpha.5",
-      "publishedAt": "2026-11-25T01:11:35Z"
+      "tag": "rust-v0.174.0-alpha.11",
+      "name": "0.174.0-alpha.11",
+      "publishedAt": "2026-12-01T01:20:41Z"
     }
   ],
   "starHistory": [
@@ -107,12 +107,8 @@
       "stars": 119919
     },
     {
-      "date": "2026-08-31",
-      "stars": 120286
-    },
-    {
-      "date": "2026-09-02",
-      "stars": 120799
+      "date": "2026-09-01",
+      "stars": 120556
     },
     {
       "date": "2026-09-03",
@@ -139,8 +135,8 @@
       "stars": 122358
     },
     {
-      "date": "2026-09-10",
-      "stars": 122956
+      "date": "2026-09-09",
+      "stars": 122655
     },
     {
       "date": "2026-09-11",
@@ -163,8 +159,8 @@
       "stars": 124229
     },
     {
-      "date": "2026-09-17",
-      "stars": 124854
+      "date": "2026-09-16",
+      "stars": 124566
     },
     {
       "date": "2026-09-18",
@@ -191,8 +187,8 @@
       "stars": 126070
     },
     {
-      "date": "2026-09-25",
-      "stars": 126365
+      "date": "2026-09-24",
+      "stars": 126248
     },
     {
       "date": "2026-09-26",
@@ -219,8 +215,8 @@
       "stars": 127475
     },
     {
-      "date": "2026-10-03",
-      "stars": 127676
+      "date": "2026-10-02",
+      "stars": 127577
     },
     {
       "date": "2026-10-04",
@@ -247,8 +243,8 @@
       "stars": 128317
     },
     {
-      "date": "2026-10-11",
-      "stars": 128596
+      "date": "2026-10-10",
+      "stars": 128468
     },
     {
       "date": "2026-10-12",
@@ -275,8 +271,8 @@
       "stars": 129566
     },
     {
-      "date": "2026-10-19",
-      "stars": 129841
+      "date": "2026-10-18",
+      "stars": 129679
     },
     {
       "date": "2026-10-20",
@@ -303,8 +299,8 @@
       "stars": 130830
     },
     {
-      "date": "2026-10-27",
-      "stars": 131085
+      "date": "2026-10-26",
+      "stars": 130940
     },
     {
       "date": "2026-10-28",
@@ -331,8 +327,8 @@
       "stars": 132817
     },
     {
-      "date": "2026-11-04",
-      "stars": 133094
+      "date": "2026-11-03",
+      "stars": 132955
     },
     {
       "date": "2026-11-05",
@@ -355,8 +351,8 @@
       "stars": 134127
     },
     {
-      "date": "2026-11-11",
-      "stars": 134839
+      "date": "2026-11-10",
+      "stars": 134641
     },
     {
       "date": "2026-11-12",
@@ -383,8 +379,8 @@
       "stars": 135612
     },
     {
-      "date": "2026-11-19",
-      "stars": 135838
+      "date": "2026-11-18",
+      "stars": 135745
     },
     {
       "date": "2026-11-20",
@@ -411,8 +407,8 @@
       "stars": 136395
     },
     {
-      "date": "2026-11-27",
-      "stars": 136634
+      "date": "2026-11-26",
+      "stars": 136522
     },
     {
       "date": "2026-11-28",
@@ -425,6 +421,10 @@
     {
       "date": "2026-11-30",
       "stars": 136856
+    },
+    {
+      "date": "2026-12-01",
+      "stars": 136999
     }
   ],
   "links": {

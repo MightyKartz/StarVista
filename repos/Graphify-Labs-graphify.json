@@ -7,10 +7,10 @@
   "archived": false,
   "primaryLanguage": "Python",
   "languageColor": "#3572a5",
-  "stars": 155211,
-  "forks": 14947,
-  "openIssues": 1775,
-  "pushedAt": "2026-11-28T20:36:44Z",
+  "stars": 155810,
+  "forks": 14992,
+  "openIssues": 1784,
+  "pushedAt": "2026-11-30T16:56:24Z",
   "topics": [
     "ai-agents",
     "antigravity",
@@ -35,7 +35,7 @@
   ],
   "license": "Apache-2.0",
   "activity": "active",
-  "starDelta7d": 2966,
+  "starDelta7d": 3057,
   "ownerAvatarUrl": "https://avatars.githubusercontent.com/u/297659074?v=4",
   "languages": {
     "Python": 1,
@@ -48,6 +48,11 @@
     "text": "graphify is a Python project focused on Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. It is tagged with ai-agents, antigravity, and ast."
   },
   "releases": [
+    {
+      "tag": "v0.9.124",
+      "name": "v0.9.124",
+      "publishedAt": "2026-11-30T16:56:24Z"
+    },
     {
       "tag": "v0.9.123",
       "name": "v0.9.123",
@@ -67,11 +72,6 @@
       "tag": "v0.9.120",
       "name": "v0.9.120",
       "publishedAt": "2026-11-25T13:21:18Z"
-    },
-    {
-      "tag": "v0.9.119",
-      "name": "v0.9.119",
-      "publishedAt": "2026-11-24T15:23:07Z"
     }
   ],
   "starHistory": [
@@ -96,16 +96,12 @@
       "stars": 112401
     },
     {
-      "date": "2026-08-31",
-      "stars": 112789
-    },
-    {
       "date": "2026-09-01",
       "stars": 113132
     },
     {
-      "date": "2026-09-03",
-      "stars": 114099
+      "date": "2026-09-02",
+      "stars": 113665
     },
     {
       "date": "2026-09-04",
@@ -156,8 +152,8 @@
       "stars": 116829
     },
     {
-      "date": "2026-09-17",
-      "stars": 118669
+      "date": "2026-09-16",
+      "stars": 118140
     },
     {
       "date": "2026-09-18",
@@ -204,8 +200,8 @@
       "stars": 121971
     },
     {
-      "date": "2026-09-30",
-      "stars": 122587
+      "date": "2026-09-29",
+      "stars": 122234
     },
     {
       "date": "2026-10-01",
@@ -256,8 +252,8 @@
       "stars": 125677
     },
     {
-      "date": "2026-10-14",
-      "stars": 126264
+      "date": "2026-10-13",
+      "stars": 126001
     },
     {
       "date": "2026-10-15",
@@ -308,8 +304,8 @@
       "stars": 135535
     },
     {
-      "date": "2026-10-28",
-      "stars": 137234
+      "date": "2026-10-27",
+      "stars": 136413
     },
     {
       "date": "2026-10-29",
@@ -356,8 +352,8 @@
       "stars": 144138
     },
     {
-      "date": "2026-11-10",
-      "stars": 145263
+      "date": "2026-11-09",
+      "stars": 144685
     },
     {
       "date": "2026-11-11",
@@ -408,8 +404,8 @@
       "stars": 151738
     },
     {
-      "date": "2026-11-24",
-      "stars": 152753
+      "date": "2026-11-23",
+      "stars": 152245
     },
     {
       "date": "2026-11-25",
@@ -434,6 +430,10 @@
     {
       "date": "2026-11-30",
       "stars": 155211
+    },
+    {
+      "date": "2026-12-01",
+      "stars": 155810
     }
   ],
   "links": {
